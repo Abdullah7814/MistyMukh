@@ -112,7 +112,7 @@ body {
     display: flex;
     min-height: calc(100vh - 90px);
     align-items: center;
- border-bottom: 1px solid #FFF0E6;
+    border-bottom: 1px solid #FFF0E6;
 }
 
 
@@ -189,7 +189,7 @@ body {
     justify-content: space-between;
     gap: 40px;
     width: 1100px;
-   
+
 
 }
 
@@ -653,21 +653,21 @@ body {
 
     font-size: 18px;
     font-weight: bold;
-  
+
 }
 
 
 
 
-.packeg-chart-intro h1{
+.packeg-chart-intro h1 {
 
-    padding-top:8px ;
+    padding-top: 8px;
 }
 
 
 
 
-.packeg-chart-teable{
+.packeg-chart-teable {
 
     background-color: white;
     margin-top: 40px;
@@ -680,14 +680,14 @@ body {
 
 
 
-.packeg-chart-teable h3{
+.packeg-chart-teable h3 {
 
-    padding-bottom:20px ;
+    padding-bottom: 20px;
 }
 
 
 
-table{
+table {
     border-collapse: collapse;
     width: 100%;
 }
@@ -695,18 +695,18 @@ table{
 
 
 
-.packeg-chart-teable thead tr td{
+.packeg-chart-teable thead tr td {
 
-    background-color:#FFF0E6;
-   font-weight: bold;
-   color: #181818;
-   border-bottom: 2px solid #FD6E0A;
+    background-color: #FFF0E6;
+    font-weight: bold;
+    color: #181818;
+    border-bottom: 2px solid #FD6E0A;
 }
 
 
 
 
-.packeg-chart-teable  tr td{
+.packeg-chart-teable tr td {
 
     padding: 15px 20px;
 }
@@ -719,22 +719,22 @@ table{
 
 
 
-table tbody{
+table tbody {
     font-size: 15.4px;
 }
 
 
 
-.tbody-1{
+.tbody-1 {
 
-font-weight: bold;
-color:#374151 ;
+    font-weight: bold;
+    color: #374151;
 
 }
 
 
 
-.tbody-2{
+.tbody-2 {
 
     color: #374151;
 }
@@ -742,7 +742,7 @@ color:#374151 ;
 
 
 
-.tbody-3{
+.tbody-3 {
 
     color: #374151;
 }
@@ -750,7 +750,7 @@ color:#374151 ;
 
 
 
-.tbody-4{
+.tbody-4 {
 
     font-size: 14.1px;
     color: #9CA3AF;
@@ -759,7 +759,7 @@ color:#374151 ;
 
 
 
-.tbody-5{
+.tbody-5 {
 
     font-weight: bold;
     color: #FD6E0A;
@@ -777,7 +777,7 @@ color:#374151 ;
 
 /* table er tbody er prottek row er niche border er jonno design start */
 
-.tbody-tr{
+.tbody-tr {
 
     border-bottom: 1px solid #F3F4F6;
 }
@@ -791,9 +791,9 @@ color:#374151 ;
 
 
 
-.packeg-chart-teable tbody button{
+.packeg-chart-teable tbody button {
 
-    padding:6px 14px ;
+    padding: 6px 14px;
     font-weight: bold;
     color: #FD6E0A;
     border: 1px solid #FD6E0A;
@@ -805,14 +805,14 @@ color:#374151 ;
 
 
 
-.teable-hot{
- padding: 2px 8px;
- background-color:#FFF0E6;
- font-size: 13px;
- font-weight: bold;
- color: #EF4444;
- margin-left: 6px;
- border-radius: 4px;
+.teable-hot {
+    padding: 2px 8px;
+    background-color: #FFF0E6;
+    font-size: 13px;
+    font-weight: bold;
+    color: #EF4444;
+    margin-left: 6px;
+    border-radius: 4px;
 }
 
 
@@ -820,7 +820,7 @@ color:#374151 ;
 
 
 
-.packeg-chart-teable tfoot td{
+.packeg-chart-teable tfoot td {
     text-align: center;
     background-color: #FFF0E6;
     font-weight: bold;
@@ -831,3 +831,177 @@ color:#374151 ;
 
 
 
+
+
+/* teable booking start */
+
+
+
+.teable-book-parent-div {
+
+    max-width: 1280px;
+    margin-top: 119px;
+}
+
+
+
+.teable-book-intro {
+
+    text-align: center;
+    line-height: 50px;
+}
+
+
+
+
+.teable-book-intro small {
+
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+
+.teable-book-information-sheet {
+    width: 800px;
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 40px;
+    border: 1px solid #FFF0E6;
+    border-radius: 12px;
+
+}
+
+
+
+
+.information-sheet-container {
+
+    padding: 48px 50px;
+
+
+}
+
+
+
+
+.fieldset-1 {
+
+    border: 2px solid #ccbcb3;
+    border-radius: 8px;
+}
+
+
+
+
+.fieldset-1 legend {
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+
+.fieldset-1 legend span {
+
+    padding-left: 5px;
+}
+
+
+
+.fieldset-1-name-info {
+
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 25px 35px 25px;
+
+}
+
+
+
+
+.fieldset-1 label {
+
+    font-size: 15.2px;
+    font-weight: 600;
+}
+
+
+
+.fieldset-1 input {
+
+    padding: 15px 40px;
+    border-radius: 6px;
+    border: 1px solid #cec8c4;
+    font-size: 17px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.fieldset-1-name-info-div-1 {
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+
+.fieldset-1-name-info-div-1-full-name {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+
+
+.fieldset-1-name-info-div-1-email-address {
+
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+
+}
+
+
+
+
+
+
+.fieldset-1-name-info-div-2 {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+
+.fieldset-1-name-info-div-2-mobile-number {
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+.fieldset-1-name-info-div-2-branch-selector {
+
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+}
