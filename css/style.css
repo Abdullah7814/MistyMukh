@@ -866,7 +866,7 @@ table tbody {
     width: 800px;
     background-color: white;
     margin: 0 auto;
-    margin-top: 40px;
+    margin-top: 32px;
     border: 1px solid #FFF0E6;
     border-radius: 12px;
 
@@ -877,7 +877,7 @@ table tbody {
 
 .information-sheet-container {
 
-    padding: 48px 50px;
+    padding: 30px 50px;
 
 
 }
@@ -889,6 +889,7 @@ table tbody {
 
     border: 2px solid #ccbcb3;
     border-radius: 8px;
+    background-color: #fffbf8;
 }
 
 
@@ -935,6 +936,7 @@ table tbody {
     border-radius: 6px;
     border: 1px solid #cec8c4;
     font-size: 17px;
+    background-color: white;
 
 }
 
@@ -1004,4 +1006,265 @@ table tbody {
     display: flex;
     flex-direction: column;
     margin-top: 16px;
+}
+
+
+
+
+
+
+
+/* booking teable box style */
+
+
+
+
+
+
+.fieldset-2 {
+
+    margin: 1px 50px;
+    padding: 14px 25px 35px 25px;
+  background-color: #fffbf8;
+    border: 2px solid #ccbcb3;
+    border-radius: 8px;
+
+
+}
+
+
+
+
+.fieldset-2 legend {
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+
+
+.fieldset-2 legend span {
+
+    padding-left: 5px;
+
+}
+
+
+
+
+.booking-description-box {
+
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+.booking-description-box label {
+    font-size: 15.2px;
+    font-weight: 600;
+}
+
+
+
+
+
+.booking-description-box input {
+
+    border-radius: 6px;
+    border: 1px solid #cec8c4;
+    background-color: white;
+    font-size: 16.4px;
+}
+
+
+
+
+
+.booking-description-box-date {
+
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+
+
+.booking-description-box-date input {
+
+    padding: 12px 30px;
+}
+
+
+
+.booking-description-box-time {
+
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+
+
+
+.booking-description-box-time input {
+
+    padding: 10px 33px;
+}
+
+
+
+
+.booking-description-box-guest-number {
+
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+}
+
+
+
+.booking-description-box-guest-number input {
+
+    padding: 12px;
+
+
+}
+
+
+
+
+
+
+/* input er kaj finish */
+
+
+
+
+.input-radio-container {
+
+    margin-top: 17px;
+}
+
+
+
+.input-radio-container p {
+
+    font-size: 17px;
+    font-weight: 600;
+
+}
+
+
+
+
+
+.input-radio-hero{
+
+    margin-top: 5px;
+}
+
+
+
+
+
+
+.input-radio-parent{
+
+display: flex;
+gap: 35px;
+
+}
+
+
+
+
+.input-radio-parent label{
+
+font-size: 15px;
+
+}
+
+
+
+/* fieldset-2 er kaj ses */
+
+
+
+.special-request{
+
+  margin: 25px 50px;
+
+}
+
+
+
+.special-request-label{
+
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+
+.special-request-input{
+
+padding-top: 7px;
+
+}
+
+
+
+.special-request-input textarea{
+
+    padding-top: 15px;
+    padding-left: 15px;
+     border: 2px solid #ccbcb3;
+     border-radius: 6px;
+     font-weight: 300;
+    background-color: #fffbf8;
+    color: rgb(7, 0, 0);
+}
+
+
+
+
+/* textarea er kaj ses */
+
+
+
+
+.booking-button-container{
+    margin: 18px 50px;
+}
+
+
+
+.booking-button-container button{
+
+font-size: 17.2px;
+font-weight: 600;
+color: white;
+    padding: 12px 100px;
+    width: 100%;
+    background-color: #FD6E0A;
+    border: none;
+    border-radius: 6px;
+}
+
+
+.fa-paper-plane {
+
+    color: white;
+}
+
+
+
+.booking-button-container span{
+
+    padding-left: 5px;
 }
