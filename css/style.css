@@ -1025,7 +1025,7 @@ table tbody {
 
     margin: 1px 50px;
     padding: 14px 25px 35px 25px;
-  background-color: #fffbf8;
+    background-color: #fffbf8;
     border: 2px solid #ccbcb3;
     border-radius: 8px;
 
@@ -1163,7 +1163,7 @@ table tbody {
 
 
 
-.input-radio-hero{
+.input-radio-hero {
 
     margin-top: 5px;
 }
@@ -1173,19 +1173,19 @@ table tbody {
 
 
 
-.input-radio-parent{
+.input-radio-parent {
 
-display: flex;
-gap: 35px;
+    display: flex;
+    gap: 35px;
 
 }
 
 
 
 
-.input-radio-parent label{
+.input-radio-parent label {
 
-font-size: 15px;
+    font-size: 15px;
 
 }
 
@@ -1195,15 +1195,15 @@ font-size: 15px;
 
 
 
-.special-request{
+.special-request {
 
-  margin: 25px 50px;
+    margin: 25px 50px;
 
 }
 
 
 
-.special-request-label{
+.special-request-label {
 
     font-size: 18px;
     font-weight: 600;
@@ -1211,21 +1211,21 @@ font-size: 15px;
 
 
 
-.special-request-input{
+.special-request-input {
 
-padding-top: 7px;
+    padding-top: 7px;
 
 }
 
 
 
-.special-request-input textarea{
+.special-request-input textarea {
 
     padding-top: 15px;
     padding-left: 15px;
-     border: 2px solid #ccbcb3;
-     border-radius: 6px;
-     font-weight: 300;
+    border: 2px solid #ccbcb3;
+    border-radius: 6px;
+    font-weight: 300;
     background-color: #fffbf8;
     color: rgb(7, 0, 0);
 }
@@ -1238,17 +1238,17 @@ padding-top: 7px;
 
 
 
-.booking-button-container{
+.booking-button-container {
     margin: 18px 50px;
 }
 
 
 
-.booking-button-container button{
+.booking-button-container button {
 
-font-size: 17.2px;
-font-weight: 600;
-color: white;
+    font-size: 17.2px;
+    font-weight: 600;
+    color: white;
     padding: 12px 100px;
     width: 100%;
     background-color: #FD6E0A;
@@ -1264,7 +1264,99 @@ color: white;
 
 
 
-.booking-button-container span{
+.booking-button-container span {
+
+    padding-left: 5px;
+}
+
+
+
+
+
+
+/* video and location add er style suru */
+
+
+
+
+
+
+#video-location-container {
+
+    width: 1280px;
+    margin-top: 110px;
+   
+}
+
+
+
+
+.video-location-hero-intro {
+
+    text-align: center;
+}
+
+
+
+
+.video-location-hero-intro p {
+
+    font-size: 17px;
+    font-weight: bold;
+    padding-bottom: 11px;
+}
+
+
+
+
+.video-location-hero-intro h1 {
+
+    font-weight: bold;
+}
+
+
+
+.video-location-parent {
+
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+
+
+.live-video {
+
+    width: 535px;
+    background-color: rgb(250, 250, 250);
+    border: 1px solid #FFF0E6;
+    border-radius: 12px;
+
+}
+
+
+
+.making-video {
+
+    padding: 25px 25px 10px 25px;
+
+}
+
+
+
+.making-video p {
+
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+
+
+.making-video p span {
 
     padding-left: 5px;
 }
