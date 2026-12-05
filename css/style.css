@@ -1,16 +1,63 @@
+
+
+html{
+
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+
+
+
+
+
+
 body {
     font-family: "Hind Siliguri", sans-serif;
     font-style: normal;
     min-height: 100vh;
     max-width: 1280px;
     margin: 0 auto;
-    background-color: #FFF8F5;
+    background-color: rgb(65, 63, 63);
 }
 
 
 * {
     margin: 0px;
 }
+
+
+
+.all-parents-div {
+
+    background-color: #FFF8F5;
+
+}
+
+
+button {
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+
+button:hover {
+
+    background-color: #888787;
+    transform: scale(1.08);
+    box-shadow: 0px 5px 15px rgb(185, 182, 182);
+}
+
+
+
+
+
+
+/* header er kaj suru */
+
+
 
 
 
@@ -49,8 +96,15 @@ body {
     align-items: center;
     border-bottom: 2px solid #f0c19a67;
     padding: 23px;
-    max-width: 1100px;
+    min-width: 1100px;
     margin: 0 auto;
+    position: fixed;
+    width: 100p%;
+    top: 0;
+    left:0;
+    right:0;
+    max-width:1100px;
+    z-index: 1000;
 
 }
 
@@ -222,6 +276,8 @@ body {
 }
 
 .naruto-parent {
+    width: 1100px;
+    margin: 0 auto;
     display: flex;
     justify-content: space-between;
     background-color: white;
@@ -348,7 +404,7 @@ body {
 
 
 #our-speciality {
-    width: 1100px;
+    width: 1280px;
 }
 
 
@@ -371,7 +427,8 @@ body {
     display: flex;
     justify-content: space-between;
     padding-top: 40px;
-    width: 1280px;
+    width: 1100px;
+    margin: 0 auto;
 
 }
 
@@ -458,7 +515,7 @@ body {
 
 
 #signature-combo-platar {
-    max-width: 1100px;
+    max-width: 1280px;
 }
 
 
@@ -485,13 +542,23 @@ body {
 
 
 
+
+.signature-combo-platar-parent-div {
+
+    width: 1100px;
+    margin: 0 auto;
+}
+
+
+
 .signature-image {
     width: 347px;
     height: 558px;
     margin-top: 40px;
     display: flex;
     justify-content: space-between;
-    gap: 130px;
+    gap: 30px;
+
 }
 
 
@@ -668,7 +735,8 @@ body {
 
 
 .packeg-chart-teable {
-
+    width: 1100px;
+    margin: 0 auto;
     background-color: white;
     margin-top: 40px;
     padding: 40px;
@@ -1011,6 +1079,17 @@ table tbody {
 
 
 
+.fieldset-1-name-info-div-2-branch-selector select {
+
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #cec8c4;
+    font-size: 17px;
+}
+
+
+
+
 
 
 
@@ -1285,7 +1364,16 @@ table tbody {
 
     width: 1280px;
     margin-top: 110px;
-   
+
+}
+
+
+
+
+.video-location-hero {
+
+    width: 1100px;
+    margin: 0 auto;
 }
 
 
@@ -1318,7 +1406,6 @@ table tbody {
 
 .video-location-parent {
 
-    width: 1100px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
@@ -1363,7 +1450,213 @@ table tbody {
 
 
 
-.making-video iframe{
+.making-video iframe {
 
     border-radius: 8px;
+}
+
+
+
+
+
+
+/* footer er style suru */
+
+
+
+
+
+
+#footer {
+
+    width: 1280px;
+    background-color: black;
+    margin-top: 110px;
+}
+
+
+
+.footer-container {
+
+    width: 1100px;
+    margin: 0 auto;
+    color: white;
+    padding: 0px 0px 23px 0px;
+
+}
+
+
+
+
+.fotter-hero {
+    padding: 60px 0px 30px 0px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(54, 53, 53);
+
+}
+
+
+
+
+
+/* footer facebook er kaj suru */
+
+
+
+.footer-facebook {
+
+    width: 300px;
+}
+
+
+
+.footer-facebook h2 {
+
+    font-weight: bold;
+}
+
+
+
+.footer-facebook p {
+
+    margin-top: 11px;
+    color: #9CA3AF;
+    line-height: 26px;
+    font-size: 15.2px;
+}
+
+
+
+
+
+.footer-facebook-icon {
+
+    display: flex;
+    gap: 12px;
+    margin-top: 5px;
+
+}
+
+
+
+.footer-facebook-icon p {
+
+    font-size: 25px;
+    color: rgb(240, 236, 236);
+
+}
+
+
+
+
+
+/* opeing time er kaj suru*/
+
+
+
+
+.footer-opening-time {
+
+    width: 300px;
+}
+
+
+
+
+.footer-opening-time-intro {
+
+    font-size: 18.4px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+
+
+
+.footer-opening-time-days {
+
+    font-size: 16px;
+    color: #9CA3AF;
+
+}
+
+
+
+.footer-opening-time-days-time {
+
+    margin-top: 7px;
+    color: #9CA3AF;
+
+}
+
+
+
+.footer-opening-time-extra-info {
+
+    margin-top: 7px;
+    font-weight: bold;
+}
+
+
+
+
+/* footer-communication er kaj suru */
+
+
+
+.footer-communication {
+
+    width: 300px;
+}
+
+
+
+
+.footer-communication-intro {
+
+    font-size: 18.4px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+
+
+.footer-communication-location {
+
+    color: #9CA3AF;
+}
+
+
+
+.footer-communication-mobile-number {
+
+    margin-top: 7px;
+    color: #9CA3AF;
+}
+
+
+
+.footer-communication-email {
+
+    margin-top: 7px;
+    color: #9CA3AF;
+}
+
+
+
+
+
+.footer-last-line {
+
+    margin-top: 23px;
+    text-align: center;
+}
+
+
+
+.footer-last-line p {
+
+    font-size: 14.1px;
+    color: #9CA3AF;
 }
